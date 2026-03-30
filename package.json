@@ -1,0 +1,21 @@
+{
+  "name": "scrollrod",
+  "version": "1.0.0",
+  "description": "ScrollRod | Smooth Scroller.",
+  "main": "ScrollRod.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satorumurmur/ScrollRod.git"
+  },
+  "author": {
+    "name": "Satoru Matsushima"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/satorumurmur/ScrollRod/issues"
+  },
+  "homepage": "https://github.com/satorumurmur/ScrollRod#readme"
+}
